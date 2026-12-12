@@ -1,0 +1,9 @@
+# YT Playlist Radio - VODKA
+# Pon una playlist por linea con este formato:
+#   Nombre=https://www.youtube.com/playlist?list=XXXXXXXX
+#
+# Usa enlaces de LISTA (/playlist?list=...), no de video suelto (/watch?v=...).
+# Las playlists deben ser publicas o no listadas (que abran sin iniciar sesion).
+#
+# Ejemplo (cambialo por el tuyo):
+Mi Playlist=https://www.youtube.com/playlist?list=YOUR_PLAYLIST_ID

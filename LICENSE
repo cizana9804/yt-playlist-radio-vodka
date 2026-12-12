@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 cizana9804
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Scope note / Nota de alcance:
+
+This MIT license covers only the files authored in this repository: the
+compatibility host (src/), the build script, the installer and the
+documentation. It does NOT cover the original YT Playlist Radio plugin
+(authored by its respective authors), its assets, the game, the launcher,
+VISE, ViceHook/Kerosene, or any third-party tools downloaded at runtime.
+Those keep their own licenses and terms.
+
+Esta licencia MIT cubre solo los archivos creados en este repositorio: el
+host de compatibilidad (src/), el script de compilacion, el instalador y la
+documentacion. NO cubre el plugin original YT Playlist Radio (de sus
+respectivos autores), sus assets, el juego, el launcher, VISE,
+ViceHook/Kerosene ni las herramientas de terceros que se descargan en
+tiempo de ejecucion. Todos ellos mantienen sus propias licencias.

@@ -1,0 +1,74 @@
+==========================================================
+ YT Playlist Radio en VODKA — TECLAS
+==========================================================
+
+Todas las teclas se configuran en el archivo `radio.ini` de esta misma
+carpeta. Cambia lo que hay a la derecha del `=` por la tecla que quieras,
+cierra el juego y vuelve a abrirlo (las teclas se leen al arrancar).
+
+----------------------------------------------------------
+ VALORES QUE PUEDES PONER
+----------------------------------------------------------
+  F1 ... F12
+  Una letra:            A, B, ... Z
+  Un digito:            0 ... 9
+  PGUP, PGDN, HOME, END, INSERT, DELETE, PAUSE
+  NUMPLUS, NUMMINUS
+  Los simbolos:         [ ] - = ,
+  Codigo hexadecimal:   0x77   (por si tu tecla no tiene nombre)
+  Vacio o "none":       tecla desactivada
+
+Ejemplo:  key_next_track=PGDN
+          key_engine_toggle=K
+          key_vol_up=none
+
+AVISO para teclados en espanol: las teclas [ y ] normalmente necesitan
+AltGr, y el mod no las detecta. Para el volumen usa letras, digitos o el
+teclado numerico.
+
+----------------------------------------------------------
+ TECLAS DE LA RADIO (las lee el plugin)
+----------------------------------------------------------
+  key_toggle        Encender/apagar Custom a mano.
+                    Vacio = solo se controla desde la rueda de radio.
+  key_pause         Pausar / reanudar.
+  key_next_track    Siguiente cancion.            (por defecto END)
+  key_prev_track    Cancion anterior.             (por defecto HOME)
+  key_vol_up        Subir volumen.                (por defecto 9)
+  key_vol_down      Bajar volumen.                (por defecto 0)
+  key_next_source   Siguiente fuente de musica.   (por defecto PGDN)
+  key_prev_source   Fuente anterior.              (por defecto PGUP)
+  key_shuffle       Aleatorio.
+  key_scrub_fwd     Avanzar dentro de la cancion.
+  key_scrub_back    Retroceder dentro de la cancion.
+
+Las teclas de volumen (9 y 0 por defecto) son CONTEXTUALES:
+  - Si Custom esta sonando, cambian el volumen de la musica de YouTube.
+  - Si suena la radio del coche, cambian el volumen de esa emisora.
+
+----------------------------------------------------------
+ TECLAS DEL HOST VODKA (motor del vehiculo)
+----------------------------------------------------------
+  key_engine_toggle         Encender/apagar el motor del coche. (P)
+  vodka_keep_engine_on_exit 1 = al bajarte, el motor se queda encendido
+                            para que siga la radio. 0 = se apaga como siempre.
+
+----------------------------------------------------------
+ MANDO (XInput / DualSense)
+----------------------------------------------------------
+  Nombres estilo Xbox, unidos con "+":
+    pad_toggle, pad_pause, pad_next_track, pad_prev_track,
+    pad_vol_up, pad_vol_down, pad_shuffle,
+    pad_next_source, pad_prev_source, pad_wheel_source
+
+  Ejemplo:  pad_next_track=RT+B
+            pad_prev_track=RT+X
+
+----------------------------------------------------------
+ SI ALGO NO RESPONDE
+----------------------------------------------------------
+En `gta6-custom-radio-vodka.log` busca las lineas `key_...=... -> VK 0xNN`
+que escribe el host al arrancar:
+  - VK 0x00 con un nombre raro = esa tecla no existe, elige otra.
+  - Si la tecla aparece pero no hace nada, puede que el juego no tenga el
+    foco (mira las lineas `focus:`).
